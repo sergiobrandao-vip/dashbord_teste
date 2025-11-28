@@ -1,0 +1,5 @@
+{
+  "name": "TeleStripe Manager",
+  "description": "A friendly dashboard to manage Telegram subscriptions via Stripe. Ideal for beginners to visualize how payments control channel access.",
+  "requestFramePermissions": []
+}
